@@ -1,6 +1,6 @@
 # Character Consistency & Continuity Skill
 
-**Author: Haitham Hashim Abdulrhamn (هيثم هاشم عبد الرحمن)**
+**Author: Haitham Hashim Abdulrhman (هيثم هاشم عبد الرحمن)**
 
 ## Purpose
 Keep the same character, wardrobe, props, style, and world state stable across every AI-generated video clip, and repair the smallest broken layer instead of regenerating whole scenes.
